@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "decimal_places": 2,
+  "items": [
+    {"id":"A","value":"1/3","weight":"1/2"},
+    {"id":"B","value":"2/3","weight":"3/2"},
+    {"id":"C","value":"99","weight":"0"}
+  ],
+  "claims":{"weighted_sum":"7/6","weight_sum":"2","rounded_average":"0.58"}
+}

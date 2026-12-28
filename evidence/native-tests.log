@@ -1,0 +1,14 @@
+test_claim_larger_than_item_limit (test_audit.TestAudit.test_claim_larger_than_item_limit) ... ok
+test_exact_equivalent_claims (test_audit.TestAudit.test_exact_equivalent_claims) ... ok
+test_examples_and_replay (test_audit.TestAudit.test_examples_and_replay) ... ok
+test_invalid_cli_and_limit (test_audit.TestAudit.test_invalid_cli_and_limit) ... ok
+test_large_bounded_intermediates (test_audit.TestAudit.test_large_bounded_intermediates) ... ok
+test_mismatch_beats_absent (test_audit.TestAudit.test_mismatch_beats_absent) ... ok
+test_random_integer_oracle (test_audit.TestAudit.test_random_integer_oracle) ... ok
+test_reject_special_file_inputs (test_audit.TestAudit.test_reject_special_file_inputs) ... ok
+test_ties_and_canonical_zero (test_audit.TestAudit.test_ties_and_canonical_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 1.338s
+
+OK
